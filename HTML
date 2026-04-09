@@ -1,0 +1,552 @@
+<!doctype html>
+<html lang="hi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Shiv Stationery — Best Stationery Store</title>
+
+
+
+  <meta name="description" content="Shiv Stationery - notebooks, pens, art supplies. Contact: +91 98765 43210. Best team for packaging & delivery." />
+
+  <!-- Simple reset + modern responsive styling (ONLY CSS) -->
+  <style>
+    :root{
+      --bg:#858b90;
+      --card:#f5eeee;
+      --muted:#6b7280;
+      --accent:#2563eb;
+      --accent-2:#7c3aed;
+      --radius:12px;
+      --maxw:1200px;
+      --shadow: 0 8px 30px rgba(15,23,42,0.06);
+      --gap:18px;
+      --pad:20px;
+    }
+ 
+    *{box-sizing:border-box}
+    html,body{height:100%;margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial;color:#0f172a;background:var(--bg);}
+    a{color:inherit;text-decoration:none}
+    img{max-width:100%;display:block;border-radius:8px}
+
+    .wrap{max-width:var(--maxw);margin:28px auto;padding:0 16px}
+
+    /* Header */
+    header{background:linear-gradient(90deg, rgba(216, 223, 238, 0.06), rgba(124,58,237,0.04));border-radius:14px;padding:18px;margin-bottom:20px;display:flex;align-items:center;justify-content:space-between;gap:12px;box-shadow:var(--shadow)}
+    .brand{display:flex;gap:12px;align-items:center}
+    .logo{width:64px;height:64px;border-radius:12px;background:linear-gradient(135deg,var(--accent),var(--accent-2));display:flex;align-items:center;justify-content:center;color:#fff;font-weight:800;font-size:20px img src="bg.image"}
+    .brand-info h1{margin:0;font-size:20px}
+    .brand-info p{margin:2px 0 0;font-size:13px;color:var(--muted)}
+
+    nav{display:flex;gap:12px;align-items:center}
+    .btn{padding:10px 14px;border-radius:10px;border:0;font-weight:600;cursor:pointer}
+    .btn-outline{background:transparent;border:1px solid rgba(15,23,42,0.06)}
+    .btn-primary{background:var(--accent);color:white}
+
+    /* Layout */
+    .hero{display:grid;grid-template-columns:1fr 420px;gap:24px;align-items:center;margin-top:18px}
+    .hero-card{background:var(--card);padding:20px;border-radius:var(--radius);box-shadow:var(--shadow)}
+    .hero h2{margin:0 0 8px;font-size:26px}
+    .hero p{margin:0;color:var(--muted);line-height:1.45}
+
+    /* Quick details */
+    .shop-highlights{display:flex;gap:12px;margin-top:14px;flex-wrap:wrap}
+    .highlight{background:#fff;padding:12px;border-radius:12px;border:1px solid #eef3ff;min-width:150px;text-align:center}
+    .highlight b{display:block;font-size:18px}
+
+    /* Products */
+    .section-title{display:flex;align-items:center;justify-content:space-between;margin:12px 0}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+    .product{background:var(--card);padding:12px;border-radius:12px;border:1px solid #f0f6ff;box-shadow:0 6px 18px rgba(2,6,23,0.04)}
+    .product h3{margin:8px 0 6px;font-size:16px}
+    .price{font-weight:700}
+
+    /* Team */
+    .team-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+    .member{background:var(--card);padding:14px;border-radius:12px;text-align:center;box-shadow:var(--shadow);border:1px solid #f6f7fb}
+    .member img{width:120px;height:120px;object-fit:cover;margin:0 auto 10px;border-radius:999px}
+    .member h4{margin:6px 0 4px}
+    .role{font-size:13px;color:var(--muted)}
+
+    /* Contact */
+    .contact-area{display:grid;grid-template-columns:1fr 420px;gap:20px}
+    .contact-details{background:var(--card);padding:18px;border-radius:12px;border:1px solid #eef3ff}
+    .contact-details p{margin:8px 0;color:var(--muted)}
+    .contact-form{background:var(--card);padding:18px;border-radius:12px;border:1px solid #eef3ff}
+    label{display:block;font-size:13px;margin-bottom:6px}
+    input[type="text"], input[type="email"], textarea{width:100%;padding:10px;border-radius:8px;border:1px solid #e6eef9;margin-bottom:10px;font-size:14px}
+    textarea{resize:vertical;min-height:100px}
+
+    /* Footer */
+    footer{margin-top:22px;padding:18px;border-radius:12px;background:linear-gradient(180deg,#fff, #fbfdff);border:1px solid #eef5ff;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+    .socials{display:flex;gap:10px;align-items:center}
+
+    /* Responsive */
+    @media (max-width:1100px){
+      .grid{grid-template-columns:repeat(2,1fr)}
+      .team-grid{grid-template-columns:repeat(2,1fr)}
+      .hero{grid-template-columns:1fr}
+      .contact-area{grid-template-columns:1fr}
+    }
+    @media (max-width:640px){
+      .grid{grid-template-columns:1fr}
+      .team-grid{grid-template-columns:1fr}
+      header{flex-direction:column;align-items:flex-start;gap:10px}
+      nav{width:100%;justify-content:flex-end}
+    }
+
+    /* small helpers */
+    .muted{color:var(--muted)}
+    .pill{display:inline-block;padding:6px 10px;border-radius:999px;background:#f1f5ff;font-weight:600;color:var(--accent)}
+    .notes{font-size:13px;color:var(--muted)}
+
+    body {
+        font-family: Arial, sans-serif;
+        background: #e7c9c9;
+        margin: 0;
+        padding: 20px;
+    }
+
+    h1 {
+        text-align: center;
+        margin-bottom: 20px;
+    }
+
+    .controls {
+        display: flex;
+        gap: 15px;
+        justify-content: center;
+        margin-bottom: 20px;
+        flex-wrap: wrap;
+    }
+
+    input, select {
+        padding: 10px;
+        font-size: 16px;
+        border: 1px solid #0e0404;
+        border-radius: 5px;
+        width: 220px;
+    }
+
+    .container {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        gap: 15px;
+    }
+
+    .item {
+        background: rgb(226, 219, 219);
+        padding: 15px;
+        border-radius: 6%;
+        text-align: center;
+        box-shadow: 0 0 5px rgba(0,0,0,0.1);
+    }
+
+    .price {
+        font-size: 18px;
+        font-weight: bold;
+        color: #1a7c1a;
+    }
+
+</style>
+</head>
+<body>
+     
+  <div class="wrap">
+    <!-- Header -->
+    <header>
+      <div class="brand">
+        <div class="logo">SS</div>
+        <div class="brand-info">
+          <h1>SHIV STATIONERY</h1>
+          <p>Quality stationery • Fast packing • Trusted since 2024</p>
+        </div>
+      </div>
+
+      <nav>
+        <a class="btn btn-outline" href="#products">Products</a>
+        <a class="btn btn-outline" href="#team">Best Team</a>
+        <a class="btn btn-primary" href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <!-- Controls -->
+<div class="controls">
+    <input type="text" id="searchBox" placeholder="Search  stationery Item...">
+
+    <select id="categoryFilter">
+        <option value="all">All Categories</option>
+        <option value="PENS">PENS</option>
+        <option value="PENCILS">PENCILS</option>
+        <option value="BOOKS">BOOKS</option>
+        <option value="COLOURS">COLOURS</option>
+        <option value="KITS">KITS</option>
+        <option value="PREMIUM PEN">PREMIUM PEN</option>
+    </select>
+
+    <select id="priceSort">
+        <option value="none">Sort by Price</option>
+        <option value="low">Low → High</option>
+        <option value="high">High → Low</option>
+    </select>
+</div>
+ <head>
+    
+
+<!-- Items -->
+<div class="container" id="itemContainer">
+
+    <div class="item" data-name="shap full scab book" data-category="BOOKS" data-price="100">
+        <h3>SHAPE BOOK</h3>
+        <img src="shape.jpeg" height="240" width="180">
+        <p  class="price">₹100</p>
+        
+    </div>
+
+    <div class="item" data-name="doms book" data-category="BOOKS" data-price="110">
+        <h3>DOMS BOOK</h3>
+         <img src="doms.jpeg" height="240" width="180">
+        <p class="price">₹110</p>
+    </div>
+
+    <div class="item" data-name="classment book" data-category="BOOKS" data-price="130">
+        <h3>classment book</h3>
+        <img src="classmate.jpeg" height="240" width="180">
+        <p class="price">₹130</p>
+    </div>
+
+    <div class="item" data-name="carbon pencils" data-category="PENCILS" data-price="85">
+        <h3>doms pencils</h3>
+        <img src="carbon.jpeg" height="240" width="180">
+        <p class="price">₹85</p>
+    </div>
+
+    <div class="item" data-name="X1 pencils" data-category="PENCILS" data-price="70">
+        <h3>doms pencils</h3>
+        <img src="x1.jpeg" height="240" width="180">
+        <p class="price">₹70</p>
+    </div>
+
+    <div class="item" data-name="zesta pencils" data-category="PENCILS" data-price="100">
+        <h3>apsara pencils</h3>
+        <img src="zesta.jpeg" height="240" width="180">
+        <p class="price">₹100</p>
+    </div>
+
+    <div class="item" data-name="zoom pencils" data-category="PENCILS" data-price="160">
+        <h3>doms pencils</h3>
+        <img src="zoom .jpeg" height="240" width="180">
+        <p class="price">₹160</p>
+    </div>
+
+     <div class="item" data-name="neon pencils" data-category="PENCILS" data-price="120">
+        <h3>doms pencils</h3>
+        <img src="neon.jpeg" height="240" width="180">
+        <p class="price">₹120</p>
+    </div>
+
+     <div class="item" data-name="OX pens" data-category="PENS" data-price="200">
+        <h3>husar pens</h3>
+        <img src="ox.jpeg" height="240" width="180">
+        <p class="price">₹200</p>
+    </div>
+
+    <div class="item" data-name="fighter pens" data-category="PENS" data-price="210">
+        <h3>fair pens</h3>
+        <img src="fighter.jpeg" height="240" width="180">
+        <p class="price">₹210</p>
+    </div>
+
+    <div class="item" data-name="panda pens" data-category="PENS" data-price="300">
+        <h3>figo pens</h3>
+        <img src="panda.jpeg" height="240" width="180">
+        <p class="price">₹300</p>
+    </div>
+
+    <div class="item" data-name="doms union kit" data-category="KITS" data-price="150">
+        <h3>unicon kit</h3>
+        <img src="unicon.jpeg" height="240" width="180">
+        <p class="price">₹150</p>
+    </div>
+
+    <div class="item" data-name="doms speeds kit" data-category="KITS" data-price="150">
+        <h3>speeds kit</h3>
+        <img src="speeds.jpeg" height="240" width="180">
+        <p class="price">₹150</p>
+    </div>
+    
+    <div class="item" data-name="quine kit" data-category="KITS" data-price="900">
+        <h3>sutcet quine kit</h3>
+        <img src="sutcate.jpeg" height="240" width="180">
+        <p class="price">₹900</p>
+    </div>
+
+    <div class="item" data-name="arts apps nxt kit" data-category="KITS" data-price="425">
+        <h3> doms kit</h3>
+        <img src="art app nxt.jpeg" height="240" width="180">
+        <p class="price">₹425</p>
+    </div>
+
+    <div class="item" data-name="gear kit" data-category="KITS" data-price="800">
+        <h3> doms kit</h3>
+        <img src="gear.jpeg" height="240" width="180">
+        <p class="price">₹800</p>
+    </div>
+
+     <div class="item" data-name="water colour" data-category="COLOURS" data-price="320">
+        <h3> doms colour </h3>
+        <img src="water.jpeg" height="240" width="180">
+        <p class="price">₹320</p>
+    </div>
+
+     <div class="item" data-name="plastic crayons colour" data-category="COLOURS" data-price="90">
+        <h3> doms colour </h3>
+        <img src="plastic crayons.jpeg" height="240" width="180">
+        <p class="price">₹90</p>
+    </div>
+
+    <div class="item" data-name="pencils colour" data-category="COLOURS" data-price="70">
+        <h3> doms colour </h3>
+        <img src="pencil.jpeg" height="240" width="180">
+        <p class="price">₹70</p>
+    </div>
+
+    <div class="item" data-name="poster colour" data-category="COLOURS" data-price="190">
+        <h3> doms colour </h3>
+        <img src="poster.jpeg" height="240" width="180">
+        <p class="price">₹190</p>
+    </div>
+
+    <div class="item" data-name="skech pen colour" data-category="COLOURS" data-price="60">
+        <h3> doms colour </h3>
+        <img src="skech pen.jpeg" height="240" width="180">
+        <p class="price">₹60</p>
+    </div>
+
+    <div class="item" data-name=" parker beta " data-category="PREMIUM PEN" data-price="1290">
+        <h3> parker pen  </h3>
+        <img src="parker.jpeg" height="240" width="180">
+        <p class="price">₹1290</p>
+    </div>
+
+</div>
+
+<script>
+    const searchBox = document.getElementById("searchBox");
+    const categoryFilter = document.getElementById("categoryFilter");
+    const priceSort = document.getElementById("priceSort");
+    const itemContainer = document.getElementById("itemContainer");
+
+    let items = Array.from(document.querySelectorAll(".item"));
+
+    function filterItems() {
+        let searchValue = searchBox.value.toLowerCase();
+        let categoryValue = categoryFilter.value;
+        let sortValue = priceSort.value;
+
+        let filtered = items.filter(item => {
+            let name = item.dataset.name.toLowerCase();
+            let category = item.dataset.category;
+            return (
+                name.includes(searchValue) &&
+                (categoryValue === "all" || category === categoryValue)
+            );
+        });
+
+        if (sortValue === "low") {
+            filtered.sort((a, b) => a.dataset.price - b.dataset.price);
+        } else if (sortValue === "high") {
+            filtered.sort((a, b) => b.dataset.price - a.dataset.price);
+        }
+
+        itemContainer.innerHTML = "";
+        filtered.forEach(item => itemContainer.appendChild(item));
+    }
+
+    searchBox.addEventListener("input", filterItems);
+    categoryFilter.addEventListener("change", filterItems);
+    priceSort.addEventListener("change", filterItems);
+</script>
+
+   
+    <!-- Hero -->
+    <section class="hero">
+      <div class="hero-card">
+        <h2>shiv stationery happines for kids </h2>
+
+        <p>Notebooks, pens, art supplies, school & office essentials — sab kuchy ek jagah. Bulk orders ke liye discount aur reliable delivery.</p>
+
+        <div class="shop-highlights" aria-hidden="false">
+          <div class="highlight">
+            <div class="muted">Delivery</div>
+            <b>Pan-India</b>
+            <div class="notes">Fast & safe packing</div>
+          </div>
+          <div class="highlight">
+            <div class="muted">Minimum Order</div>
+            <b>₹200</b>
+            <div class="notes">Free delivery on ₹999+</div>
+          </div>
+          <div class="highlight">
+            <div class="muted">Payment</div>
+            <b>COD / UPI / Card</b>
+            <div class="notes">Secure checkout</div>
+          </div>
+        </div>
+
+        <!-- Short product preview -->
+        <div style="margin-top:16px">
+          <div class="section-title">
+            <strong>comeing soon..</strong>
+            <span class="pill">New Arrivals</span>
+          </div>
+
+          <div class="grid" id="products">
+            <!-- Product 1 -->
+            <article class="product">
+              <img src="kalay.jpg" alt="clay">
+              <h3>doms clay</h3>
+              <div class="muted">best toy for kids</div>
+              <div class="price">₹coming soon..</div>
+            </article>
+
+            <!-- Product 2 -->
+            <article class="product">
+              <img src="compass.jpeg" alt="compass">
+              <h3>special campass box </h3>
+              <div class="muted">best compass</div>
+              <div class="price">₹coming soon..</div>
+            </article>
+
+            <!-- Product 3 -->
+            <article class="product">
+              <img src="stationery.jpeg" alt="Stationery kits">
+              <h3>qunice stationery kit </h3>
+              <div class="muted">For kids and student</div>
+              <div class="price">₹coming soon..</div>
+            </article>
+          </div>
+        </div>
+      </div>
+
+      <!-- Aside: Quick contact card -->
+      <aside class="hero-card" aria-label="Quick Contact">
+        <h3 style="margin-top:0">Order / Contact</h3>
+
+        <!-- Full contact details as requested -->
+        <div style="margin:10px 0">
+          <div style="font-weight:700;font-size:18px">Shiv Stationery</div>
+          <div class="muted">Store ID: SS-001</div>
+        </div>
+
+        <div style="margin-top:8px">
+          <div class="muted">Phone / WhatsApp</div>
+          <div style="font-weight:700;font-size:16px">+91 81406 30208</div>
+        </div>
+
+        <div style="margin-top:8px">
+          <div class="muted">Email</div>
+          <div style="font-weight:700;font-size:14px">shivstationery2016@gmail.com</div>
+        </div>
+
+        <div style="margin-top:8px">
+          <div class="muted">Address</div>
+          <div class="notes">11-aavkar heritage,kalawad road ,rajkot </div>
+        </div>
+
+        <div style="margin-top:14px;display:flex;gap:10px">
+          <a class="btn btn-primary" href="#contact">Message</a>
+          <a class="btn btn-outline" href="mailto:sales@shivstationery.example">Email</a>
+        </div>
+
+        <hr style="margin:14px 0;border:none;border-top:1px solid #f0f6ff">
+
+        <div class="notes">Office Hours: Mon–Sat • 09:00–20:00</div>
+      </aside>
+    </section>
+
+    <!-- Team -->
+    <section id="team" style="margin-top:22px">
+      <div class="section-title">
+        <strong>Best Team — Packaging, Quality & Support</strong>
+        <span class="muted">Experienced • Fast • Trustworthy</span>
+      </div>
+
+      
+        <div class="member" role="listitem">
+          <img src="tirth.jpeg">
+          <h4>TIRTH PANSURIYA </h4>
+          <div class="role"> Manager</div>
+          <p class="muted" style="margin-top:8px">Quality checks & returns handling specialist.</p>
+        </div>
+
+       
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" style="margin-top:22px">
+      <div class="section-title">
+        <strong>Contact / Order Form</strong>
+        <span class="muted">Fill below and we will contact you — or WhatsApp on +91 98765 43210</span>
+      </div>
+
+      <div class="contact-area" style="margin-top:12px">
+        <div class="contact-details">
+          <h3 style="margin-top:0">Store Details</h3>
+          <p><strong>Phone:</strong> +91 8140630208</p>
+          <p><strong>Email:</strong> shivstationery2015@gmail.com</p>
+          <p><strong>Address:</strong> 11-aavakar heritage,kalawad road,rajkot</p>
+          <p><strong>GST:</strong> 07ABCDE1234F1Z5</p>
+
+          <h4 style="margin-top:12px">Follow Us</h4>
+          <div class="socials">
+            <a href="#" aria-label="Facebook">Facebook</a>
+            <a href="#" aria-label="Instagram">Instagram</a>
+            <a href="#" aria-label="WhatsApp">WhatsApp</a>
+          </div>
+        </div>
+
+        <div class="contact-form">
+          <h3 style="margin-top:0">Order / Inquiry</h3>
+
+          <!-- NOTE: This form uses mailto fallback. For production, integrate with server or form service. -->
+          <form action="mailto:sales@shivstationery.example?subject=Order%20Enquiry%20from%20Website" method="post" enctype="text/plain">
+            <label for="name">full Name</label>
+            <input id="name" name="Name" type="text" placeholder="full Name" required>
+
+            <label for="phone">Phone / WhatsApp</label>
+            <input id="phone" name="Phone" type="text" placeholder="+91 9XXXXXXXXX" required>
+
+            <label for="email">Email</label>
+            <input id="email" name="Email" type="email" placeholder="abcd@email.com">
+
+            <label for="message">Message / Order Details</label>
+            <textarea id="message" name="Message" placeholder="Product name, quantity, delivery pin code..." required></textarea>
+
+            <div style="display:flex;gap:10px;justify-content:flex-end;margin-top:8px">
+              <button type="reset" class="btn btn-outline">Reset</button>
+              <button type="submit" class="btn btn-primary">Send Message</button>
+            </div>
+          </form>
+
+          <p class="notes" style="margin-top:10px">Note: Mail client se send hota hai. Professional use ke liye backend ya form service (e.g., Formspree) use karein.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      <div>
+        <strong>Shiv Stationery</strong>
+        <div class="muted">©️ 2025 • All rights reserved</div>
+      </div>
+
+      <div style="text-align:right">
+        <div class="muted">Contact: +91 8140630208 shivstationery2016@gamil.com</div>
+        <div style="margin-top:6px" class="muted">Designed by Shiv Stationery Team</div>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
